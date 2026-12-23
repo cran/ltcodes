@@ -1,0 +1,12 @@
+d833bf05737fc4493b933c30556cb78f *DESCRIPTION
+804285a51bd793fc52ef80681390db80 *LICENSE
+6854a69f45d2f7e53a7d5e510656f7a8 *NAMESPACE
+1d0d6ce1b961cd90a54bea030c093551 *NEWS.md
+940c1a0d70624f5fb3feb07ec340b4a8 *R/ltcodes.R
+0f78f79b6b2f44edcc1a14c2a99b3920 *man/is_company_code.Rd
+77d7cb9a8bc0274f5a9631e1f6a77d3e *man/is_iban.Rd
+f0b548c28935b19245780eca73aded96 *man/is_personal_code.Rd
+650bef6fe8eb7bdc4b83d1f2a639be27 *man/is_vat_number.Rd
+53e603eec7fdbd2a827f72c1358ced18 *man/personal_code_birth_date.Rd
+1ba4ee3206af11142b3556394f42b74b *man/personal_code_sex.Rd
+9d0d6caa8bed85e1bc7941e43114488f *tests/checks.R
